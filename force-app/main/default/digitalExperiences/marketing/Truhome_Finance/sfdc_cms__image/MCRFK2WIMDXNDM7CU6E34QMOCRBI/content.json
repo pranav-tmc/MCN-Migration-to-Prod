@@ -1,0 +1,16 @@
+{
+  "type" : "sfdc_cms__image",
+  "title" : "Home Improvement Loan",
+  "contentBody" : {
+    "sfdc_cms:media" : {
+      "source" : {
+        "fileSize" : 22511.0,
+        "mimeType" : "image/jpeg",
+        "ref" : "0sNgL00000daTJZUA2",
+        "type" : "file",
+        "size" : 22511
+      }
+    }
+  },
+  "urlName" : "home-improvement-loan"
+}

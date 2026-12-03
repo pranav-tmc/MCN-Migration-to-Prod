@@ -1,0 +1,617 @@
+{
+  "type" : "sfdc_cms__form",
+  "title" : "LP form",
+  "contentBody" : {
+    "formsubmission" : {
+      "actions" : [ {
+        "attributes" : {
+          "formData" : "{!$form.fields}",
+          "formId" : "{!$form.id}",
+          "formVersion" : "{!$form.version}",
+          "pageReferenceId" : "{!$page.id}"
+        },
+        "definition" : "sfdc_cms/umaFormSubmissionAction"
+      }, {
+        "attributes" : {
+          "message" : "Thank you for your submission."
+        },
+        "definition" : "sfdc_cms/showThankYouAction"
+      } ]
+    },
+    "lightning:brandSource" : {
+      "defaultBrandOption" : "sfdcBrand"
+    },
+    "lightning:dataProviders" : [ {
+      "attributes" : {
+        "objectApiName" : "Lead",
+        "recordTypeId" : "012gL000005qmdZQAQ"
+      },
+      "definition" : "sfdc_cms__recordDataProvider",
+      "sfdcExpressionKey" : "Lead"
+    } ],
+    "lightning:expressions" : [ ],
+    "sfdc_cms:block" : {
+      "definition" : "sfdc_cms/rootContentBlock",
+      "id" : "c81df6f8-d3c9-4c6e-a159-f9c1ed8a3ac6",
+      "type" : "block",
+      "children" : [ {
+        "attributes" : {
+          "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+          "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+          "lightning:colorScheme" : "{!$brand.colorScheme}",
+          "lightning:margin" : "{!$brand.spacing.none}",
+          "lightning:padding" : "{!$brand.spacing.xSmall}",
+          "reverseOrderOnMobile" : false,
+          "stackOnMobile" : true,
+          "lightning:backgroundImage" : {
+            "repeat" : "no-repeat",
+            "position" : "center center",
+            "size" : "cover"
+          }
+        },
+        "definition" : "lightning/section",
+        "id" : "bdc87c5d-7503-4b11-a078-fe3c9d8d70e1",
+        "type" : "block",
+        "children" : [ {
+          "attributes" : {
+            "columnWidth" : 12.0,
+            "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+            "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+            "lightning:colorScheme" : "{!$brand.colorScheme}",
+            "lightning:margin" : "{!$brand.spacing.none}",
+            "lightning:padding" : "{!$brand.spacing.xSmall}",
+            "lightning:verticalAlignment" : "top",
+            "lightning:backgroundImage" : {
+              "repeat" : "no-repeat",
+              "position" : "center center",
+              "size" : "cover"
+            }
+          },
+          "definition" : "lightning/column",
+          "id" : "5c901ef5-2b70-40f8-a01d-f97938ff6a29",
+          "type" : "block",
+          "children" : [ {
+            "attributes" : {
+              "align" : "center",
+              "level" : 3.0,
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:colorGroup" : {
+                "backgroundColor" : "{!$brand.colorScheme.root}",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "linkColor" : "{!$brand.colorScheme.primaryAccent}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "lightning:typography" : "{!$brand.typography.heading.heading3}",
+              "text" : "<span style=\"font-size:24px\">Enter details to Apply Online</span>"
+            },
+            "definition" : "lightning/heading",
+            "id" : "91e067ad-df76-47d4-bc5a-6500c8a8c3f2",
+            "type" : "block"
+          } ]
+        } ]
+      }, {
+        "attributes" : {
+          "lightning:backgroundImage" : {
+            "position" : "center center",
+            "repeat" : "no-repeat",
+            "size" : "cover"
+          },
+          "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+          "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+          "lightning:colorScheme" : "{!$brand.colorScheme}",
+          "lightning:customCss" : [ {
+            "declaration" : "display:block;background-color:#000671;padding:25px;border-radius:14px;border:1px solid #e5eaf0;box-shadow:0 4px 15px rgba(0, 0, 0, 0.06);box-sizing:border-box;margin-bottom:20px",
+            "selector" : ":host"
+          } ],
+          "lightning:margin" : "{!$brand.spacing.none}",
+          "lightning:padding" : "{!$brand.spacing.xSmall}",
+          "reverseOrderOnMobile" : false,
+          "stackOnMobile" : true
+        },
+        "definition" : "lightning/section",
+        "id" : "56d0114a-4ae9-4089-b78a-9d43227860d3",
+        "type" : "block",
+        "children" : [ {
+          "attributes" : {
+            "columnWidth" : 6.0,
+            "lightning:backgroundImage" : {
+              "position" : "center center",
+              "repeat" : "no-repeat",
+              "size" : "cover"
+            },
+            "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+            "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+            "lightning:colorScheme" : "{!$brand.colorScheme}",
+            "lightning:margin" : "{!$brand.spacing.none}",
+            "lightning:padding" : "{!$brand.spacing.xSmall}",
+            "lightning:verticalAlignment" : "top"
+          },
+          "definition" : "lightning/column",
+          "id" : "3b84dfe6-9cc1-4143-94ac-3fdbf6e18d30",
+          "type" : "block",
+          "children" : [ {
+            "attributes" : {
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:customCss" : [ {
+                "declaration" : "background-color:#f8fafc;border:1px solid #cbd5e1;border-radius:7px;color:#1e293b;padding:8px 12px;font-family:Arial,sans-serif;font-size:14px;min-height:38px",
+                "selector" : ":host"
+              } ],
+              "lightning:formInputColorGroup" : {
+                "backgroundColor" : "#f8fafc",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:horizontalAlignment" : "left",
+              "lightning:inputTypography" : "{!$brand.typography.input.input1}",
+              "lightning:labelTypography" : {
+                "fontFamily" : "{!$brand.fontFamily.arialBlack}",
+                "fontSize" : "{!$brand.fontSize.small}",
+                "fontWeight" : "{!$brand.fontWeight.normal}",
+                "letterSpacing" : "normal",
+                "lineHeight" : 1.5,
+                "textTransform" : "none"
+              },
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "maxLength" : 40.0,
+              "sfdc_cms:fieldReference" : "{!Lead.FirstName}",
+              "sfdc_cms:formInputDefaultValueTextProperty" : {
+                "defaultValue" : "",
+                "valueType" : "staticValue"
+              },
+              "sfdc_cms:formInputHiddenProperty" : false,
+              "sfdc_cms:formInputLabelProperty" : "First Name",
+              "sfdc_cms:formInputNameProperty" : "FirstName",
+              "sfdc_cms:formInputRequiredProperty" : false,
+              "width" : "auto"
+            },
+            "definition" : "lightning/inputText",
+            "id" : "476798f1-1f41-4c05-b288-1c89fff2c46e",
+            "type" : "block"
+          }, {
+            "attributes" : {
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:customCss" : [ {
+                "declaration" : "background-color:#f8fafc;border:1px solid #cbd5e1;border-radius:7px;color:#1e293b;padding:8px 12px;font-family:Arial,sans-serif;font-size:14px;min-height:38px",
+                "selector" : ":host"
+              } ],
+              "lightning:formInputColorGroup" : {
+                "backgroundColor" : "#f8fafc",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:horizontalAlignment" : "left",
+              "lightning:inputTypography" : "{!$brand.typography.input.input1}",
+              "lightning:labelTypography" : {
+                "fontFamily" : "{!$brand.fontFamily.arialBlack}",
+                "fontSize" : "{!$brand.fontSize.small}",
+                "fontWeight" : "{!$brand.fontWeight.normal}",
+                "letterSpacing" : "normal",
+                "lineHeight" : 1.5,
+                "textTransform" : "none"
+              },
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "maxLength" : 80.0,
+              "sfdc_cms:fieldReference" : "{!Lead.Email}",
+              "sfdc_cms:formInputLabelProperty" : "Email",
+              "sfdc_cms:formInputNameProperty" : "Email",
+              "sfdc_cms:formInputRequiredProperty" : false,
+              "width" : "auto"
+            },
+            "definition" : "lightning/inputEmail",
+            "id" : "67d12f88-1118-4b89-b449-8893e8118fe4",
+            "type" : "block"
+          }, {
+            "attributes" : {
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:customCss" : [ {
+                "declaration" : "background-color:#f8fafc;border:1px solid #cbd5e1;border-radius:7px;color:#1e293b;padding:8px 12px;font-family:Arial,sans-serif;font-size:14px;min-height:38px",
+                "selector" : ":host"
+              } ],
+              "lightning:formInputColorGroup" : {
+                "backgroundColor" : "#f8fafc",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:horizontalAlignment" : "left",
+              "lightning:inputTypography" : "{!$brand.typography.input.input1}",
+              "lightning:labelTypography" : {
+                "fontFamily" : "{!$brand.fontFamily.arialBlack}",
+                "fontSize" : "{!$brand.fontSize.small}",
+                "fontWeight" : "{!$brand.fontWeight.normal}",
+                "letterSpacing" : "normal",
+                "lineHeight" : 1.5,
+                "textTransform" : "none"
+              },
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "options" : [ {
+                "label" : "New",
+                "value" : "New"
+              }, {
+                "label" : "Working",
+                "value" : "Working"
+              }, {
+                "label" : "Qualified",
+                "value" : "Qualified"
+              }, {
+                "label" : "Converted",
+                "value" : "Converted"
+              } ],
+              "sfdc_cms:fieldReference" : "{!Lead.Status}",
+              "sfdc_cms:formInputHiddenProperty" : false,
+              "sfdc_cms:formInputLabelProperty" : "Status",
+              "sfdc_cms:formInputNameProperty" : "Status",
+              "sfdc_cms:formInputRequiredProperty" : true,
+              "width" : "auto"
+            },
+            "definition" : "lightning/inputDropdown",
+            "id" : "9e6e4bad-e608-48ce-9090-674e01699ee0",
+            "type" : "block"
+          }, {
+            "attributes" : {
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:customCss" : [ {
+                "declaration" : "background-color:#f8fafc;border:1px solid #cbd5e1;border-radius:7px;color:#1e293b;padding:8px 12px;font-family:Arial,sans-serif;font-size:14px;min-height:38px",
+                "selector" : ":host"
+              } ],
+              "lightning:formInputColorGroup" : {
+                "backgroundColor" : "#f8fafc",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:horizontalAlignment" : "left",
+              "lightning:inputTypography" : "{!$brand.typography.input.input1}",
+              "lightning:labelTypography" : {
+                "fontFamily" : "{!$brand.fontFamily.arialBlack}",
+                "fontSize" : "{!$brand.fontSize.small}",
+                "fontWeight" : "{!$brand.fontWeight.normal}",
+                "letterSpacing" : "normal",
+                "lineHeight" : 1.5,
+                "textTransform" : "none"
+              },
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "options" : [ {
+                "label" : "Home Loan",
+                "value" : "Home Loan"
+              }, {
+                "label" : "Home Extension Loan",
+                "value" : "Home Extension Loan"
+              }, {
+                "label" : "Home Improvement Loan",
+                "value" : "Home Improvement Loan"
+              }, {
+                "label" : "Balance Transfer",
+                "value" : "Balance Transfer"
+              }, {
+                "label" : "Loan Against Commercial Property",
+                "value" : "Loan Against Commercial Property"
+              } ],
+              "sfdc_cms:fieldReference" : "{!Lead.Select_Product__c}",
+              "sfdc_cms:formInputDefaultValueDropdownProperty" : {
+                "defaultValue" : "",
+                "urlParameterValue" : "",
+                "valueType" : "staticValue"
+              },
+              "sfdc_cms:formInputHiddenProperty" : false,
+              "sfdc_cms:formInputLabelProperty" : "Select Product",
+              "sfdc_cms:formInputNameProperty" : "Select_Product__c",
+              "sfdc_cms:formInputRequiredProperty" : true,
+              "width" : "auto"
+            },
+            "definition" : "lightning/inputDropdown",
+            "id" : "fb5acd48-ae29-4721-b519-880ae14f621a",
+            "type" : "block"
+          } ]
+        }, {
+          "attributes" : {
+            "columnWidth" : 6.0,
+            "lightning:backgroundImage" : {
+              "position" : "center center",
+              "repeat" : "no-repeat",
+              "size" : "cover"
+            },
+            "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+            "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+            "lightning:colorScheme" : "{!$brand.colorScheme}",
+            "lightning:margin" : "{!$brand.spacing.none}",
+            "lightning:padding" : "{!$brand.spacing.xSmall}",
+            "lightning:verticalAlignment" : "top"
+          },
+          "definition" : "lightning/column",
+          "id" : "2e18357a-e8ca-43ac-8160-a5db08e8d043",
+          "type" : "block",
+          "children" : [ {
+            "attributes" : {
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:customCss" : [ {
+                "declaration" : "background-color:#f8fafc;border:1px solid #cbd5e1;border-radius:7px;color:#1e293b;padding:8px 12px;font-family:Arial,sans-serif;font-size:14px;min-height:38px",
+                "selector" : ":host"
+              } ],
+              "lightning:formInputColorGroup" : {
+                "backgroundColor" : "#f8fafc",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:horizontalAlignment" : "left",
+              "lightning:inputTypography" : "{!$brand.typography.input.input1}",
+              "lightning:labelTypography" : {
+                "fontFamily" : "{!$brand.fontFamily.arialBlack}",
+                "fontSize" : "{!$brand.fontSize.small}",
+                "fontWeight" : "{!$brand.fontWeight.normal}",
+                "letterSpacing" : "normal",
+                "lineHeight" : 1.5,
+                "textTransform" : "none"
+              },
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "maxLength" : 80.0,
+              "sfdc_cms:fieldReference" : "{!Lead.LastName}",
+              "sfdc_cms:formInputHiddenProperty" : false,
+              "sfdc_cms:formInputLabelProperty" : "Last Name",
+              "sfdc_cms:formInputNameProperty" : "LastName",
+              "sfdc_cms:formInputRequiredProperty" : true,
+              "width" : "auto"
+            },
+            "definition" : "lightning/inputText",
+            "id" : "906905c3-dde7-4205-ada0-ecd6a27e7311",
+            "type" : "block"
+          }, {
+            "attributes" : {
+              "includeCountryCode" : true,
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:customCss" : [ {
+                "declaration" : "background-color:#f8fafc;border:1px solid #cbd5e1;border-radius:7px;color:#1e293b;padding:8px 12px;font-family:Arial,sans-serif;font-size:14px;min-height:38px",
+                "selector" : ":host"
+              } ],
+              "lightning:formInputColorGroup" : {
+                "backgroundColor" : "#f8fafc",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:horizontalAlignment" : "left",
+              "lightning:inputTypography" : "{!$brand.typography.input.input1}",
+              "lightning:labelTypography" : {
+                "fontFamily" : "{!$brand.fontFamily.arialBlack}",
+                "fontSize" : "{!$brand.fontSize.small}",
+                "fontWeight" : "{!$brand.fontWeight.normal}",
+                "letterSpacing" : "normal",
+                "lineHeight" : 1.5,
+                "textTransform" : "none"
+              },
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "maxLength" : 40.0,
+              "sfdc_cms:fieldReference" : "{!Lead.Phone}",
+              "sfdc_cms:formInputLabelProperty" : "Phone",
+              "sfdc_cms:formInputNameProperty" : "Phone",
+              "sfdc_cms:formInputRequiredProperty" : false,
+              "width" : "auto"
+            },
+            "definition" : "lightning/inputTelephone",
+            "id" : "17581f16-2476-4679-8ea0-b468e07c7d02",
+            "type" : "block"
+          }, {
+            "attributes" : {
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:customCss" : [ {
+                "declaration" : "background-color:#f8fafc;border:1px solid #cbd5e1;border-radius:7px;color:#1e293b;padding:8px 12px;font-family:Arial,sans-serif;font-size:14px;min-height:38px",
+                "selector" : ":host"
+              } ],
+              "lightning:formInputColorGroup" : {
+                "backgroundColor" : "#f8fafc",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:horizontalAlignment" : "left",
+              "lightning:inputTypography" : "{!$brand.typography.input.input1}",
+              "lightning:labelTypography" : {
+                "fontFamily" : "{!$brand.fontFamily.arialBlack}",
+                "fontSize" : "{!$brand.fontSize.small}",
+                "fontWeight" : "{!$brand.fontWeight.normal}",
+                "letterSpacing" : "normal",
+                "lineHeight" : 1.5,
+                "textTransform" : "none"
+              },
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "max" : 2.147483647E9,
+              "min" : -2.147483648E9,
+              "sfdc_cms:fieldReference" : "{!Lead.Loan_Amount__c}",
+              "sfdc_cms:formInputHiddenProperty" : false,
+              "sfdc_cms:formInputLabelProperty" : "Loan Amount",
+              "sfdc_cms:formInputNameProperty" : "Loan_Amount__c",
+              "sfdc_cms:formInputRequiredProperty" : false,
+              "step" : 0.01,
+              "width" : "auto"
+            },
+            "definition" : "lightning/inputNumber",
+            "id" : "1e0cb8d7-d595-4776-8c1f-068d336a38a7",
+            "type" : "block"
+          }, {
+            "attributes" : {
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:customCss" : [ {
+                "declaration" : "background-color:#f8fafc;border:1px solid #cbd5e1;border-radius:7px;color:#1e293b;padding:8px 12px;font-family:Arial,sans-serif;font-size:14px;min-height:38px",
+                "selector" : ":host"
+              } ],
+              "lightning:formInputColorGroup" : {
+                "backgroundColor" : "#f8fafc",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:horizontalAlignment" : "left",
+              "lightning:inputTypography" : "{!$brand.typography.input.input1}",
+              "lightning:labelTypography" : {
+                "fontFamily" : "{!$brand.fontFamily.arialBlack}",
+                "fontSize" : "{!$brand.fontSize.small}",
+                "fontWeight" : "{!$brand.fontWeight.normal}",
+                "letterSpacing" : "normal",
+                "lineHeight" : 1.5,
+                "textTransform" : "none"
+              },
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "max" : 2.147483647E9,
+              "min" : -2.147483648E9,
+              "sfdc_cms:fieldReference" : "{!Lead.Loan_Tenure_in_years__c}",
+              "sfdc_cms:formInputHiddenProperty" : false,
+              "sfdc_cms:formInputLabelProperty" : "Loan Tenure (in years)",
+              "sfdc_cms:formInputNameProperty" : "Loan_Tenure_in_years__c",
+              "sfdc_cms:formInputRequiredProperty" : false,
+              "step" : 1.0,
+              "width" : "auto"
+            },
+            "definition" : "lightning/inputNumber",
+            "id" : "cceb6f02-41e2-43e8-9331-a5a4bd89d859",
+            "type" : "block"
+          } ]
+        } ]
+      }, {
+        "attributes" : {
+          "lightning:backgroundImage" : {
+            "position" : "center center",
+            "repeat" : "no-repeat",
+            "size" : "cover"
+          },
+          "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+          "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+          "lightning:colorScheme" : "{!$brand.colorScheme}",
+          "lightning:margin" : "{!$brand.spacing.none}",
+          "lightning:padding" : "{!$brand.spacing.xSmall}",
+          "reverseOrderOnMobile" : false,
+          "stackOnMobile" : true
+        },
+        "definition" : "lightning/section",
+        "id" : "37ec0725-abb7-4e45-a97b-31101cbfe954",
+        "type" : "block",
+        "children" : [ {
+          "attributes" : {
+            "columnWidth" : 12.0,
+            "lightning:backgroundImage" : {
+              "position" : "center center",
+              "repeat" : "no-repeat",
+              "size" : "cover"
+            },
+            "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+            "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+            "lightning:colorScheme" : "{!$brand.colorScheme}",
+            "lightning:margin" : "{!$brand.spacing.none}",
+            "lightning:padding" : "{!$brand.spacing.xSmall}",
+            "lightning:verticalAlignment" : "top"
+          },
+          "definition" : "lightning/column",
+          "id" : "153962f4-4f69-4791-bdc0-3c02abe8ef1d",
+          "type" : "block",
+          "children" : [ {
+            "attributes" : {
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:formInputColorGroup" : {
+                "backgroundColor" : "{!$brand.colorScheme.root}",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:horizontalAlignment" : "left",
+              "lightning:labelTypography" : "{!$brand.typography.label.label1}",
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "sfdc_cms:formInputDefaultValueBooleanProperty" : {
+                "urlParameterValue" : "",
+                "valueType" : "staticValue"
+              },
+              "sfdc_cms:formInputHiddenProperty" : false,
+              "sfdc_cms:formInputLabelProperty" : "I agree to the Terms & Conditions and I authorize Truhome Finance Limited (formerly known as Shriram Housing Finance Limited) & its representatives to call or SMS/Whatsapp me with reference to my loan application and also to make any enquiries regarding ",
+              "sfdc_cms:formInputNameProperty" : "checkbox",
+              "sfdc_cms:formInputRequiredProperty" : true
+            },
+            "definition" : "lightning/inputCheckbox",
+            "id" : "0efe2e17-a305-441c-ac67-14470cfb75f4",
+            "type" : "block"
+          } ]
+        } ]
+      }, {
+        "attributes" : {
+          "lightning:backgroundImage" : {
+            "position" : "center center",
+            "repeat" : "no-repeat",
+            "size" : "cover"
+          },
+          "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+          "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+          "lightning:colorScheme" : "{!$brand.colorScheme}",
+          "lightning:margin" : "{!$brand.spacing.none}",
+          "lightning:padding" : "{!$brand.spacing.xSmall}",
+          "reverseOrderOnMobile" : false,
+          "stackOnMobile" : true
+        },
+        "definition" : "lightning/section",
+        "id" : "eaca82bd-cac2-4880-ba7a-2101d93faf92",
+        "type" : "block",
+        "children" : [ {
+          "attributes" : {
+            "columnWidth" : 12.0,
+            "lightning:backgroundImage" : {
+              "position" : "center center",
+              "repeat" : "no-repeat",
+              "size" : "cover"
+            },
+            "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+            "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+            "lightning:colorScheme" : "{!$brand.colorScheme}",
+            "lightning:margin" : "{!$brand.spacing.none}",
+            "lightning:padding" : "{!$brand.spacing.xSmall}",
+            "lightning:verticalAlignment" : "top"
+          },
+          "definition" : "lightning/column",
+          "id" : "7d47dbe9-1bb2-4e85-912e-09b394207b20",
+          "type" : "block",
+          "children" : [ {
+            "attributes" : {
+              "lightning:borderRadius" : "{!$brand.buttonStyleGroup.primary.lightning:borderRadius}",
+              "lightning:borderWidth" : "{!$brand.buttonStyleGroup.primary.lightning:borderWidth}",
+              "lightning:buttonColorGroup" : "{!$brand.buttonStyleGroup.primary.lightning:buttonColorGroup}",
+              "lightning:click" : {
+                "actions" : [ {
+                  "definition" : "sfdc_cms/customEventAction",
+                  "attributes" : {
+                    "type" : "formsubmit",
+                    "options" : {
+                      "bubbles" : true
+                    }
+                  }
+                } ]
+              },
+              "lightning:horizontalAlignment" : "center",
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.buttonStyleGroup.primary.lightning:padding}",
+              "lightning:typography" : "{!$brand.buttonStyleGroup.primary.lightning:typography}",
+              "sfdc_cms:styleGroup" : "{!$brand.buttonStyleGroup.primary}",
+              "text" : "Submit",
+              "width" : "auto"
+            },
+            "definition" : "lightning/actionButton",
+            "id" : "3a8cd698-1926-4372-931a-a79f53031dca",
+            "type" : "block"
+          } ]
+        } ]
+      } ]
+    },
+    "sfdc_cms:title" : "LP form",
+    "sfdc_cms:urlName" : "lp-form"
+  },
+  "urlName" : "lp-form"
+}

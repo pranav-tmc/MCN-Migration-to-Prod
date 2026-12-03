@@ -1,0 +1,16 @@
+{
+  "type" : "sfdc_cms__image",
+  "title" : "Footer",
+  "contentBody" : {
+    "sfdc_cms:media" : {
+      "source" : {
+        "fileSize" : 153476.0,
+        "mimeType" : "image/png",
+        "ref" : "0sNgL00000d8t8vUAA",
+        "type" : "file",
+        "size" : 153476
+      }
+    }
+  },
+  "urlName" : "footer"
+}

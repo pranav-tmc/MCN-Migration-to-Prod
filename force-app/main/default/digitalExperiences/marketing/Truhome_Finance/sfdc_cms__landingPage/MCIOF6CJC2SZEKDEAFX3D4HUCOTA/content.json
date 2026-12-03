@@ -1,0 +1,194 @@
+{
+  "type" : "sfdc_cms__landingPage",
+  "title" : "Truhome Finance",
+  "contentBody" : {
+    "lightning:backgroundImage" : {
+      "position" : "center center",
+      "repeat" : "no-repeat",
+      "size" : "cover"
+    },
+    "lightning:brandSource" : {
+      "defaultBrandOption" : "sfdcBrand"
+    },
+    "lightning:dataProviders" : [ ],
+    "lightning:expressions" : [ ],
+    "sfdc_cms:block" : {
+      "definition" : "sfdc_cms/rootContentBlock",
+      "id" : "ff8764ee-a3dd-4542-bde2-ce656fd15f4c",
+      "type" : "block",
+      "children" : [ {
+        "attributes" : {
+          "lightning:backgroundImage" : {
+            "position" : "center center",
+            "repeat" : "no-repeat",
+            "size" : "cover"
+          },
+          "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+          "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+          "lightning:colorScheme" : "{!$brand.colorScheme}",
+          "lightning:margin" : "{!$brand.spacing.none}",
+          "lightning:padding" : "{!$brand.spacing.xSmall}",
+          "reverseOrderOnMobile" : false,
+          "stackOnMobile" : true
+        },
+        "definition" : "lightning/section",
+        "id" : "9aa4dbdf-a345-408b-8daf-7a17fc9c2d73",
+        "type" : "block",
+        "children" : [ {
+          "attributes" : {
+            "columnWidth" : 12.0,
+            "lightning:backgroundImage" : {
+              "position" : "center center",
+              "repeat" : "no-repeat",
+              "size" : "cover"
+            },
+            "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+            "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+            "lightning:colorScheme" : "{!$brand.colorScheme}",
+            "lightning:margin" : "{!$brand.spacing.none}",
+            "lightning:padding" : "{!$brand.spacing.xSmall}",
+            "lightning:verticalAlignment" : "top"
+          },
+          "definition" : "lightning/column",
+          "id" : "7e98d278-b1c0-4dfe-be66-d294588a982e",
+          "type" : "block",
+          "children" : [ {
+            "attributes" : {
+              "imageFitConfig" : {
+                "width" : {
+                  "unit" : "%",
+                  "value" : 100.0
+                }
+              },
+              "imageInfo" : {
+                "altText" : "",
+                "overrideAltText" : false,
+                "source" : {
+                  "mimeType" : "image/png",
+                  "ref" : "MCAKXMKR7FAFAXHK32MFLMDNCKDE",
+                  "size" : 30369.0,
+                  "type" : "imageReference"
+                },
+                "url" : "/cms/media/MCAKXMKR7FAFAXHK32MFLMDNCKDE?fileName=Screenshot+2026-10-27+164938.png&fileHash=7f8d73aef20d86c32f146bfe57404af0"
+              },
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:colorGroup" : {
+                "backgroundColor" : "{!$brand.colorScheme.root}",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "linkColor" : "{!$brand.colorScheme.primaryAccent}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:horizontalAlignment" : "center",
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "lightning:typography" : "{!$brand.typography.paragraph.paragraph1}"
+            },
+            "definition" : "lightning/image",
+            "id" : "26ff1ac7-69a5-40b4-b835-a4150dfd8b2b",
+            "type" : "block"
+          }, {
+            "attributes" : {
+              "imageFitConfig" : {
+                "width" : {
+                  "unit" : "%",
+                  "value" : 100.0
+                }
+              },
+              "imageInfo" : {
+                "altText" : "",
+                "overrideAltText" : false,
+                "source" : {
+                  "mimeType" : "image/png",
+                  "ref" : "MCBRAFBLFTX5GCXOF7QFPBMVA26E",
+                  "size" : 908557.0,
+                  "type" : "imageReference"
+                },
+                "url" : "/cms/media/MCBRAFBLFTX5GCXOF7QFPBMVA26E?fileName=Screenshot+2026-10-27+165530.png&fileHash=738644683ce2f654953f28263d605acf"
+              },
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:colorGroup" : {
+                "backgroundColor" : "{!$brand.colorScheme.root}",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "linkColor" : "{!$brand.colorScheme.primaryAccent}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:horizontalAlignment" : "center",
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "lightning:typography" : "{!$brand.typography.paragraph.paragraph1}"
+            },
+            "definition" : "lightning/image",
+            "id" : "755890ef-a46a-4cb4-999b-217e729f7001",
+            "type" : "block"
+          }, {
+            "attributes" : {
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:colorGroup" : {
+                "backgroundColor" : "{!$brand.colorScheme.root}",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "linkColor" : "{!$brand.colorScheme.primaryAccent}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:customCss" : [ {
+                "declaration" : "border:2px solid #f58220;margin:20px;padding:10px;border-radius:6px;box-sizing:border-box",
+                "selector" : ":host"
+              } ],
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "rawHtml" : "\n<div style=\"width:100%;max-width:800px;margin:0 auto;font-family:'Arial' , sans-serif;color:#111\">\n\n  <h2 style=\"text-align:center;font-size:22px;font-weight:normal;margin:12px 0 28px\">\n    Enter details to Apply Online\n  </h2>\n\n  <form method=\"POST\" action=\"https://te1785221971392.my.site.com/lp/cms/form/submit/v1/MC6PT4GPPZZ5EI5OEE7RY7CSIO3Y\">\n\n    <table style=\"width:100%;border-collapse:collapse;table-layout:fixed\"><tbody><tr><td style=\"width:50%;padding:0 12px 20px 0\">\n          <input type=\"text\" name=\"Name\" placeholder=\"Name*\" required=\"required\" style=\"width:100%;height:48px;padding:0 14px;border:1px solid #bbb;font-size:14px\" />\n        </td><td style=\"width:50%;padding:0 0 20px 12px\">\n          <input type=\"tel\" name=\"Mobile\" placeholder=\"Mobile Number*\" required=\"required\" pattern=\"[6-9][0-9]{9}\" maxlength=\"10\" style=\"width:100%;height:48px;padding:0 14px;border:1px solid #bbb;font-size:14px\" />\n        </td></tr><tr><td style=\"padding:0 12px 20px 0\">\n          <input type=\"email\" name=\"Email\" placeholder=\"Email ID*\" required=\"required\" style=\"width:100%;height:48px;padding:0 14px;border:1px solid #bbb;font-size:14px\" />\n        </td><td style=\"padding:0 0 20px 12px\">\n          <input type=\"text\" name=\"Pincode\" placeholder=\"Pincode*\" required=\"required\" pattern=\"[0-9]{6}\" maxlength=\"6\" style=\"width:100%;height:48px;padding:0 14px;border:1px solid #bbb;font-size:14px\" />\n        </td></tr><tr><td style=\"padding:0 12px 20px 0\">\n          <select name=\"Product\" required=\"required\" style=\"width:100%;height:48px;padding:0 14px;border:1px solid #bbb;background:#fff;font-size:14px;color:#78869a\"><option value=\"\" disabled=\"disabled\" selected=\"selected\">Select Product*</option><option value=\"Home Loan\">Home Loan</option><option value=\"Home Extension Loan\">Home Extension Loan</option><option value=\"Home Improvement Loan\">Home Improvement Loan</option><option value=\"Balance Transfer\">Balance Transfer</option><option value=\"Loan Against Commercial Property\">Loan Against Commercial Property</option></select>\n        </td><td style=\"padding:0 0 20px 12px;vertical-align:top\">\n          <input type=\"number\" name=\"LoanAmount\" placeholder=\"Enter Loan Amount (₹)*\" min=\"500000\" max=\"10000000\" required=\"required\" style=\"width:100%;height:48px;padding:0 14px;border:1px solid #bbb;font-size:14px\" />\n\n          <div style=\"margin-top:7px;font-size:11px;color:#8290a8\">\n            min ₹ 500000\n            max ₹ 10000000\n          </div>\n        </td></tr><tr><td style=\"padding:0 12px 15px 0\">\n          <select name=\"LoanTenure\" required=\"required\" style=\"width:100%;height:48px;padding:0 14px;border:1px solid #bbb;background:#fff;font-size:14px;color:#78869a\"><option value=\"\" disabled=\"disabled\" selected=\"selected\">Loan Tenure (in years)*</option><option value=\"5\">5 Years</option><option value=\"10\">10 Years</option><option value=\"15\">15 Years</option><option value=\"20\">20 Years</option><option value=\"25\">25 Years</option><option value=\"30\">30 Years</option></select>\n        </td><td style=\"padding:0 0 15px 12px\"></td></tr></tbody></table>\n\n    <table style=\"width:100%;border-collapse:collapse;margin-top:10px\"><tbody><tr><td style=\"width:22px;vertical-align:top;padding:3px 12px 0 0\">\n          <input type=\"checkbox\" name=\"Consent\" value=\"Yes\" required=\"required\" style=\"width:17px;height:17px\" />\n        </td><td style=\"font-size:13px;line-height:1.5;vertical-align:top\">\n          I agree to the\n          <a href=\"#\" style=\"color:#0645ad;text-decoration:none\">Terms &amp; Conditions</a>\n          and I authorize Truhome Finance Limited (formerly known as Shriram Housing Finance Limited) &amp; its representatives to call or SMS/Whatsapp me with reference to my loan application and also to make any enquiries regarding my credit history with them.\n        </td></tr></tbody></table>\n\n    <div style=\"text-align:center;margin-top:10px\">\n      <button type=\"submit\" style=\"width:180px;height:46px;background:#2849a0;color:#fff;border:0;font-size:15px;font-weight:bold\">\n        Continue\n      </button>\n    </div>\n\n  </form>\n</div>\n<br />"
+            },
+            "definition" : "lightning/html",
+            "id" : "c0af379d-4b32-40f7-b494-233892ca476d",
+            "type" : "block"
+          }, {
+            "attributes" : {
+              "imageFitConfig" : {
+                "width" : {
+                  "unit" : "%",
+                  "value" : 100.0
+                }
+              },
+              "imageInfo" : {
+                "altText" : "",
+                "overrideAltText" : false,
+                "source" : {
+                  "mimeType" : "image/png",
+                  "ref" : "MCVXHMILLBEFEQHCVRC5VHE34UUY",
+                  "size" : 153476.0,
+                  "type" : "imageReference"
+                },
+                "url" : "/cms/media/MCVXHMILLBEFEQHCVRC5VHE34UUY?fileName=Screenshot+2026-10-27+165121.png&fileHash=4b20254c43d3a344bed6e09880207a65"
+              },
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:colorGroup" : {
+                "backgroundColor" : "{!$brand.colorScheme.root}",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "linkColor" : "{!$brand.colorScheme.primaryAccent}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:horizontalAlignment" : "center",
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "lightning:typography" : "{!$brand.typography.paragraph.paragraph1}"
+            },
+            "definition" : "lightning/image",
+            "id" : "83423ef1-64d7-410c-ab6f-a0749de40585",
+            "type" : "block"
+          } ]
+        } ]
+      } ]
+    },
+    "sfdc_cms:seoProperties" : {
+      "isIndexed" : false,
+      "title" : "Truhome Finance"
+    },
+    "sfdc_cms:title" : "Truhome Finance",
+    "sfdc_cms:urlName" : "truhome-finance",
+    "sfdc_cms:variants" : [ ]
+  },
+  "urlName" : "truhome-finance"
+}

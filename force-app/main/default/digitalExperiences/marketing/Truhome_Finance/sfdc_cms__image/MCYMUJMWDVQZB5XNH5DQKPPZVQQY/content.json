@@ -1,0 +1,16 @@
+{
+  "type" : "sfdc_cms__image",
+  "title" : "afbeelding-3-documents-",
+  "contentBody" : {
+    "sfdc_cms:media" : {
+      "source" : {
+        "fileSize" : 1964116.0,
+        "mimeType" : "image/jpeg",
+        "ref" : "0sNgL00000dzBzNUAU",
+        "type" : "file",
+        "size" : 1964116
+      }
+    }
+  },
+  "urlName" : "afbeelding-3-documents"
+}

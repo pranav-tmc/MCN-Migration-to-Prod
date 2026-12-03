@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+	
+	<types>
+		<members>marketing/Truhome_Finance.sfdc_cms__email/MCRE6Z2OKDZ5BADLD2QCJXX3ELAI</members>
+		<members>marketing/Truhome_Finance.sfdc_cms__form/MCHNU573GFBVFU3LK46WNLHYTSVA</members>
+		<members>marketing/Truhome_Finance.sfdc_cms__image/MCYMUJMWDVQZB5XNH5DQKPPZVQQY</members>
+		<members>marketing/Truhome_Finance.sfdc_cms__landingPage/MCIOF6CJC2SZEKDEAFX3D4HUCOTA</members>
+		<members>marketing/Truhome_Finance.sfdc_cms__sms/MCAGGWOVOH6RHONJQP3AKKIEKYYI</members>
+		<name>DigitalExperience</name>
+	</types>
+	<types>
+		<members>marketing/Truhome_Finance</members>
+		<name>DigitalExperienceBundle</name>
+	</types>
+	
+	<version>68.0</version>
+</Package>

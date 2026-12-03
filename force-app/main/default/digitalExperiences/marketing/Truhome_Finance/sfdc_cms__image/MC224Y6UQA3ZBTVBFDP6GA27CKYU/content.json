@@ -1,0 +1,16 @@
+{
+  "type" : "sfdc_cms__image",
+  "title" : "Home Extension Loan",
+  "contentBody" : {
+    "sfdc_cms:media" : {
+      "source" : {
+        "fileSize" : 209352.0,
+        "mimeType" : "image/png",
+        "ref" : "0sNgL00000daKY1UAM",
+        "type" : "file",
+        "size" : 209352
+      }
+    }
+  },
+  "urlName" : "home-extension-loan"
+}

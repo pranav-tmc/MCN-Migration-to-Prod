@@ -1,0 +1,21 @@
+{
+  "type" : "sfdc_cms__sms",
+  "title" : "Documents Required SMS",
+  "contentBody" : {
+    "enableMmsMedia" : false,
+    "enableUrlShortening" : true,
+    "lightning:dataProviders" : [ {
+      "attributes" : {
+        "objectApiName" : "UnifiedIndividual__dlm"
+      },
+      "definition" : "sfdc_cms__unifiedIndividualDataProvider",
+      "sfdcExpressionKey" : "$unifiedIndividual"
+    } ],
+    "lightning:expressions" : [ ],
+    "messageContent" : "Hi {{$unifiedIndividual.ssot__FirstName__c}}, thank you for your home loan enquiry with TruHome Finance. Please check your email for the document checklist and next steps or click the following link and our team will guide you through the process:\nhttps://www.truhomefinance.in/",
+    "messagePurpose" : "promotional",
+    "sfdc_cms:title" : "Documents Required SMS",
+    "sfdc_cms:variants" : [ ]
+  },
+  "urlName" : "documents-required-sms"
+}

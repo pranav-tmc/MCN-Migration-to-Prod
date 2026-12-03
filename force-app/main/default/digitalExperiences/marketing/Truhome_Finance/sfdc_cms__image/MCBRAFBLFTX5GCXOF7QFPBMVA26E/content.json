@@ -1,0 +1,16 @@
+{
+  "type" : "sfdc_cms__image",
+  "title" : "Screenshot 2026-10-27 165530",
+  "contentBody" : {
+    "sfdc_cms:media" : {
+      "source" : {
+        "fileSize" : 908557.0,
+        "mimeType" : "image/png",
+        "ref" : "0sNgL00000d8yF3UAI",
+        "type" : "file",
+        "size" : 908557
+      }
+    }
+  },
+  "urlName" : "screenshot-2026-10-27-165530"
+}

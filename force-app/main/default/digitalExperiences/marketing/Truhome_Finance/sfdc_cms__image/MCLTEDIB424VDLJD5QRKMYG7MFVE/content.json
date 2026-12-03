@@ -1,0 +1,16 @@
+{
+  "type" : "sfdc_cms__image",
+  "title" : "loan-balance-transfer",
+  "contentBody" : {
+    "sfdc_cms:media" : {
+      "source" : {
+        "fileSize" : 26622.0,
+        "mimeType" : "image/jpeg",
+        "ref" : "0sNgL00000da0fmUAA",
+        "type" : "file",
+        "size" : 26622
+      }
+    }
+  },
+  "urlName" : "loan-balance-transfer"
+}

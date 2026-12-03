@@ -1,0 +1,16 @@
+{
+  "type" : "sfdc_cms__image",
+  "title" : "Truhome Finance Logo",
+  "contentBody" : {
+    "sfdc_cms:media" : {
+      "source" : {
+        "fileSize" : 983670.0,
+        "mimeType" : "image/png",
+        "ref" : "0sNgL00000dWHwvUAG",
+        "type" : "file",
+        "size" : 983670
+      }
+    }
+  },
+  "urlName" : "truhome-finance-logo"
+}

@@ -1,0 +1,252 @@
+{
+  "type" : "sfdc_cms__email",
+  "title" : "Documents Required mail",
+  "contentBody" : {
+    "backgroundColor" : "#f3f3f3",
+    "lightning:backgroundImage" : {
+      "position" : "center center",
+      "repeat" : "no-repeat",
+      "size" : "cover"
+    },
+    "lightning:brandSource" : {
+      "defaultBrandOption" : "sfdcBrand"
+    },
+    "lightning:colorScheme" : "{!$brand.colorScheme}",
+    "lightning:dataProviders" : [ {
+      "attributes" : {
+        "dataGraphApiName" : "Truhome_Finance",
+        "dataspace" : "default"
+      },
+      "definition" : "sfdc_cms__dataGraphDataProvider",
+      "sfdcExpressionKey" : "$dataGraph"
+    } ],
+    "lightning:expressions" : [ {
+      "attributes" : {
+        "value" : "{{fallback (get (map (flatten (map (sort (get (get @root \"$dataGraph\") \"IndividualIdentityLink__dlm\") \"SourceRecordId__c\" \"desc\" \"string\") \"ssot__Individual__dlm\")) \"ssot__FirstName__c\") 0) \"\"}}"
+      },
+      "default" : "",
+      "definition" : "sfdc_cms__handlebarExpression",
+      "label" : "First_Name",
+      "sfdcExpressionKey" : "First_Name"
+    } ],
+    "lightning:padding" : "{!$brand.spacing.none}",
+    "messagePurpose" : "promotional",
+    "sfdc_cms:attachments" : [ ],
+    "sfdc_cms:block" : {
+      "definition" : "sfdc_cms/rootContentBlock",
+      "id" : "e311dcc4-be82-437f-b194-7e723022055d",
+      "type" : "block",
+      "children" : [ {
+        "attributes" : {
+          "lightning:backgroundImage" : {
+            "position" : "center center",
+            "repeat" : "no-repeat",
+            "size" : "cover"
+          },
+          "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+          "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+          "lightning:colorScheme" : "{!$brand.colorScheme}",
+          "lightning:margin" : "{!$brand.spacing.none}",
+          "lightning:padding" : "{!$brand.spacing.xSmall}",
+          "reverseOrderOnMobile" : false,
+          "stackOnMobile" : true
+        },
+        "definition" : "lightning/section",
+        "id" : "cdc2252b-9301-4391-a43f-2077ad08d41f",
+        "type" : "block",
+        "children" : [ {
+          "attributes" : {
+            "columnWidth" : 12.0,
+            "lightning:backgroundImage" : {
+              "position" : "center center",
+              "repeat" : "no-repeat",
+              "size" : "cover"
+            },
+            "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+            "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+            "lightning:colorScheme" : "{!$brand.colorScheme}",
+            "lightning:margin" : "{!$brand.spacing.none}",
+            "lightning:padding" : "{!$brand.spacing.xSmall}",
+            "lightning:verticalAlignment" : "top"
+          },
+          "definition" : "lightning/column",
+          "id" : "420b8841-3ef0-4b5f-a447-8983ab0987dc",
+          "type" : "block",
+          "children" : [ {
+            "attributes" : {
+              "imageFitConfig" : {
+                "width" : {
+                  "unit" : "%",
+                  "value" : 60.0
+                }
+              },
+              "imageInfo" : {
+                "altText" : "",
+                "overrideAltText" : false,
+                "source" : {
+                  "mimeType" : "image/png",
+                  "ref" : "MCI4IOSUJD4JFNBCLKYXS3XNHEMU",
+                  "size" : 983670.0,
+                  "type" : "imageReference"
+                },
+                "url" : "/cms/media/MCI4IOSUJD4JFNBCLKYXS3XNHEMU?fileName=Truhome+Finance+Minimalist+Logo.png&fileHash=8377679e59782f12acbb3ee258b9b0ac"
+              },
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:colorGroup" : {
+                "backgroundColor" : "{!$brand.colorScheme.root}",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "linkColor" : "{!$brand.colorScheme.primaryAccent}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:horizontalAlignment" : "center",
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "lightning:typography" : "{!$brand.typography.paragraph.paragraph1}"
+            },
+            "definition" : "lightning/image",
+            "id" : "189b6ed7-83db-4278-a639-83710dbe5a3c",
+            "type" : "block"
+          }, {
+            "attributes" : {
+              "align" : "start",
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:colorGroup" : {
+                "backgroundColor" : "{!$brand.colorScheme.root}",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "linkColor" : "{!$brand.colorScheme.primaryAccent}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "lightning:typography" : "{!$brand.typography.paragraph.paragraph1}",
+              "text" : "Hello {!$Expression.First_Name},<br /><br />Thank you for choosing TruHome Finance for your home financing needs. We've received your enquiry and look forward to helping you take the next step towards your dream home.<br /><br />To help us move forward with your home loan application, please keep the following documents ready for verification.<br /><br />"
+            },
+            "definition" : "lightning/paragraph",
+            "id" : "ce207db3-b9b5-44d1-b14e-eff47394976a",
+            "type" : "block"
+          }, {
+            "attributes" : {
+              "imageFitConfig" : {
+                "width" : {
+                  "unit" : "%",
+                  "value" : 55.0
+                }
+              },
+              "imageInfo" : {
+                "altText" : "",
+                "overrideAltText" : false,
+                "source" : {
+                  "mimeType" : "image/jpeg",
+                  "ref" : "MCYMUJMWDVQZB5XNH5DQKPPZVQQY",
+                  "size" : 1964116.0,
+                  "type" : "imageReference"
+                },
+                "url" : "/cms/media/MCYMUJMWDVQZB5XNH5DQKPPZVQQY?fileName=afbeelding-3-documents-.jpeg&fileHash=60ff3b05b87b5188d32a72c87e631a03"
+              },
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:colorGroup" : {
+                "backgroundColor" : "{!$brand.colorScheme.root}",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "linkColor" : "{!$brand.colorScheme.primaryAccent}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:horizontalAlignment" : "center",
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "lightning:typography" : "{!$brand.typography.paragraph.paragraph1}"
+            },
+            "definition" : "lightning/image",
+            "id" : "37ced69f-1b9a-4fe9-aa84-9f23226a4c7e",
+            "type" : "block"
+          }, {
+            "attributes" : {
+              "align" : "start",
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:colorGroup" : {
+                "backgroundColor" : "{!$brand.colorScheme.root}",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "linkColor" : "{!$brand.colorScheme.primaryAccent}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "lightning:typography" : "{!$brand.typography.paragraph.paragraph1}",
+              "text" : "<strong><br />Your document checklist</strong><br />- PAN Card or Form 60<br />- Identity and address proof, such as an Aadhaar card, passport, voter ID or driving licence<br />- Income proof, based on your employment type<br />- Relevant bank statements<br />- Property-related documents, as applicable to your loan<br /><strong><br />For salaried applicants<br /></strong>- Latest 3 months' salary slips or salary certificate<br />- Latest 6 months' bank statements<br />- Form 16<br /><strong><br />For self-employed applicants</strong><br />- Income Tax Returns for the last 2 years<br />- Profit and Loss statement and income computation<br />- Latest 12 months' bank statements<br /><br />Our team will guide you on the exact documents required for your profile and property. Once your documents are received, we can proceed with the necessary verification and next steps.<br /><br />"
+            },
+            "definition" : "lightning/paragraph",
+            "id" : "3039b2cc-b44b-44ca-b9dc-bab3529c547c",
+            "type" : "block"
+          }, {
+            "attributes" : {
+              "lightning:borderRadius" : "{!$brand.buttonStyleGroup.primary.lightning:borderRadius}",
+              "lightning:borderWidth" : "{!$brand.buttonStyleGroup.primary.lightning:borderWidth}",
+              "lightning:buttonColorGroup" : {
+                "backgroundColor" : "#FF891A",
+                "backgroundHoverColor" : "#e27100",
+                "borderColor" : "{!$brand.buttonStyleGroup.primary.lightning:buttonColorGroup.borderColor}",
+                "borderHoverColor" : "{!$brand.buttonStyleGroup.primary.lightning:buttonColorGroup.borderHoverColor}",
+                "textColor" : "#1B2076",
+                "textHoverColor" : "#FFFFFF"
+              },
+              "lightning:click" : {
+                "actions" : [ {
+                  "attributes" : {
+                    "openInNewTab" : false,
+                    "url" : "https://www.truhomefinance.in"
+                  },
+                  "definition" : "sfdc_cms__navigateToUrlAction",
+                  "generatedUrl" : "https://www.truhomefinance.in"
+                } ]
+              },
+              "lightning:horizontalAlignment" : "center",
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.buttonStyleGroup.primary.lightning:padding}",
+              "lightning:typography" : {
+                "fontFamily" : "{!$brand.fontFamily.arial}",
+                "fontSize" : "{!$brand.fontSize.medium}",
+                "fontWeight" : "{!$brand.fontWeight.bold}",
+                "letterSpacing" : "normal",
+                "lineHeight" : 1.5,
+                "textTransform" : "none"
+              },
+              "sfdc_cms:styleGroup" : "{!$brand.buttonStyleGroup.primary}",
+              "text" : "Connect with Our Loan Team",
+              "width" : "auto"
+            },
+            "definition" : "lightning/actionButton",
+            "id" : "d0eb7fc9-2637-4ecf-91b9-f1b9e575c7d5",
+            "type" : "block"
+          }, {
+            "attributes" : {
+              "align" : "start",
+              "lightning:borderRadius" : "{!$brand.borderRadius.square}",
+              "lightning:borderWidth" : "{!$brand.borderWeight.none}",
+              "lightning:colorGroup" : {
+                "backgroundColor" : "{!$brand.colorScheme.root}",
+                "borderColor" : "{!$brand.colorScheme.neutral}",
+                "linkColor" : "{!$brand.colorScheme.primaryAccent}",
+                "textColor" : "{!$brand.colorScheme.contrast}"
+              },
+              "lightning:margin" : "{!$brand.spacing.none}",
+              "lightning:padding" : "{!$brand.spacing.none}",
+              "lightning:typography" : "{!$brand.typography.paragraph.paragraph1}",
+              "text" : "<br />Need assistance? Our team will be happy to help you through the process.<br /><br />Warm regards,<br />TruHome <br />http://www.truhomefinance.in"
+            },
+            "definition" : "lightning/paragraph",
+            "id" : "d9f83f0a-3861-4e14-b269-d08c5451f317",
+            "type" : "block"
+          } ]
+        } ]
+      } ]
+    },
+    "sfdc_cms:title" : "Documents Required mail",
+    "sfdc_cms:urlName" : "documents-required-mail",
+    "subjectLine" : "{!$Expression.First_Name}, Your Documents are Required to Move Forward with Your Home Loan Application",
+    "sfdc_cms:variants" : [ ]
+  },
+  "urlName" : "documents-required-mail"
+}

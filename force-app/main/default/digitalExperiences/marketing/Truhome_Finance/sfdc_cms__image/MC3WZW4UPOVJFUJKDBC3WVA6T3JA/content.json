@@ -1,0 +1,16 @@
+{
+  "type" : "sfdc_cms__image",
+  "title" : "home loan",
+  "contentBody" : {
+    "sfdc_cms:media" : {
+      "source" : {
+        "fileSize" : 487719.0,
+        "mimeType" : "image/jpeg",
+        "ref" : "0sNgL00000daDWXUA2",
+        "type" : "file",
+        "size" : 487719
+      }
+    }
+  },
+  "urlName" : "home-loan"
+}
